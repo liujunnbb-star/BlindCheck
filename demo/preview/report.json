@@ -1,0 +1,170 @@
+{
+  "summary": {
+    "target": "demo",
+    "files_scanned": 3,
+    "configured_terms": 5,
+    "errors": 14,
+    "warnings": 2,
+    "infos": 1
+  },
+  "files": [
+    "paper.tex",
+    "refs.bib",
+    "supplement/README.md"
+  ],
+  "issues": [
+    {
+      "severity": "ERROR",
+      "code": "CAMERA_READY_FLAG",
+      "path": "paper.tex",
+      "line": 2,
+      "excerpt": "\\usepackage[final]{neurips_2026}",
+      "message": "non-anonymous or final/preprint template flag is active",
+      "hint": "Comment out final/preprint macros and switch to anonymous submission mode."
+    },
+    {
+      "severity": "ERROR",
+      "code": "CAMERA_READY_FLAG",
+      "path": "paper.tex",
+      "line": 3,
+      "excerpt": "\\iclrfinalcopy",
+      "message": "non-anonymous or final/preprint template flag is active",
+      "hint": "Comment out final/preprint macros and switch to anonymous submission mode."
+    },
+    {
+      "severity": "ERROR",
+      "code": "AUTHOR_BLOCK_EXPOSED",
+      "path": "paper.tex",
+      "line": 6,
+      "excerpt": "\\author{Lin Qian \\and Bo Han \\\\ Northbridge Institute \\\\ \\texttt{lin.qian@northbridge.edu}}",
+      "message": "TeX author/affiliation command contains non-anonymous text",
+      "hint": "Replace with 'Anonymous Author(s)' or use the venue's anonymous option."
+    },
+    {
+      "severity": "ERROR",
+      "code": "EMAIL_EXPOSED",
+      "path": "paper.tex",
+      "line": 6,
+      "excerpt": "\\author{Lin Qian \\and Bo Han \\\\ Northbridge Institute \\\\ \\texttt{lin.qian@northbridge.edu}}",
+      "message": "non-placeholder email address found: lin.qian@northbridge.edu",
+      "hint": "Remove personal/institutional email addresses for double-blind review."
+    },
+    {
+      "severity": "ERROR",
+      "code": "IDENTITY_LEAK",
+      "path": "paper.tex",
+      "line": 6,
+      "excerpt": "\\author{Lin Qian \\and Bo Han \\\\ Northbridge Institute \\\\ \\texttt{lin.qian@northbridge.edu}}",
+      "message": "matched configured author term 'Lin Qian'",
+      "hint": "Remove or anonymize author, affiliation, grant, or handle strings (including comments)."
+    },
+    {
+      "severity": "ERROR",
+      "code": "IDENTITY_LEAK",
+      "path": "paper.tex",
+      "line": 6,
+      "excerpt": "\\author{Lin Qian \\and Bo Han \\\\ Northbridge Institute \\\\ \\texttt{lin.qian@northbridge.edu}}",
+      "message": "matched configured author term 'Bo Han'",
+      "hint": "Remove or anonymize author, affiliation, grant, or handle strings (including comments)."
+    },
+    {
+      "severity": "ERROR",
+      "code": "IDENTITY_LEAK",
+      "path": "paper.tex",
+      "line": 6,
+      "excerpt": "\\author{Lin Qian \\and Bo Han \\\\ Northbridge Institute \\\\ \\texttt{lin.qian@northbridge.edu}}",
+      "message": "matched configured affiliation term 'Northbridge Institute'",
+      "hint": "Remove or anonymize author, affiliation, grant, or handle strings (including comments)."
+    },
+    {
+      "severity": "ERROR",
+      "code": "IDENTITY_LEAK",
+      "path": "paper.tex",
+      "line": 13,
+      "excerpt": "Code is available at https://github.com/linqian-lab/sparse-telemetry and mirrored at https://anonymous.4open.science/...",
+      "message": "matched configured handle term 'linqian-lab'",
+      "hint": "Remove or anonymize author, affiliation, grant, or handle strings (including comments)."
+    },
+    {
+      "severity": "ERROR",
+      "code": "NON_ANON_REPO_URL",
+      "path": "paper.tex",
+      "line": 13,
+      "excerpt": "Code is available at https://github.com/linqian-lab/sparse-telemetry and mirrored at https://anonymous.4open.science/...",
+      "message": "non-anonymous repository URL found: https://github.com/linqian-lab/sparse-telemetry",
+      "hint": "Use an anonymized mirror (e.g. anonymous.4open.science) or allowlist third-party baseline repos."
+    },
+    {
+      "severity": "ERROR",
+      "code": "LOCAL_USER_PATH",
+      "path": "paper.tex",
+      "line": 19,
+      "excerpt": "% Local export script originally ran under /Users/linqian/projects/edge_exp/run.py",
+      "message": "local machine user path exposed: /Users/linqian/",
+      "hint": "Replace absolute user home paths with relative paths."
+    },
+    {
+      "severity": "ERROR",
+      "code": "ACK_OR_FUNDING_EXPOSED",
+      "path": "paper.tex",
+      "line": 21,
+      "excerpt": "\\section*{Acknowledgments}",
+      "message": "acknowledgments or funding statement appears active",
+      "hint": "Hide acknowledgments and grant numbers until camera-ready."
+    },
+    {
+      "severity": "ERROR",
+      "code": "ACK_OR_FUNDING_EXPOSED",
+      "path": "paper.tex",
+      "line": 22,
+      "excerpt": "This synthetic demo is supported by Grant No. FAKE-NSFC-2026-0001.",
+      "message": "acknowledgments or funding statement appears active",
+      "hint": "Hide acknowledgments and grant numbers until camera-ready."
+    },
+    {
+      "severity": "ERROR",
+      "code": "IDENTITY_LEAK",
+      "path": "paper.tex",
+      "line": 22,
+      "excerpt": "This synthetic demo is supported by Grant No. FAKE-NSFC-2026-0001.",
+      "message": "matched configured grant term 'FAKE-NSFC-2026-0001'",
+      "hint": "Remove or anonymize author, affiliation, grant, or handle strings (including comments)."
+    },
+    {
+      "severity": "ERROR",
+      "code": "LOCAL_USER_PATH",
+      "path": "supplement/README.md",
+      "line": 4,
+      "excerpt": "Reference implementation path: C:\\Users\\linqian\\work\\telemetry\\eval.py",
+      "message": "local machine user path exposed: C:\\Users\\linqian\\",
+      "hint": "Replace absolute user home paths with relative paths."
+    },
+    {
+      "severity": "WARN",
+      "code": "SELF_CITE_FIRST_PERSON",
+      "path": "paper.tex",
+      "line": 17,
+      "excerpt": "Building on in our previous work \\cite{qian2025edge}, we reduce communication overhead across 16 synthetic nodes.",
+      "message": "first-person phrasing may reveal authorship of cited prior work",
+      "hint": "Rewrite in third person (e.g. 'Prior work [X] proposed...')."
+    },
+    {
+      "severity": "WARN",
+      "code": "NON_ANON_REPO_URL",
+      "path": "refs.bib",
+      "line": 6,
+      "excerpt": "note = {Code: https://github.com/synthetic-author/old-telemetry}",
+      "message": "non-anonymous repository URL found: https://github.com/synthetic-author/old-telemetry",
+      "hint": "Use an anonymized mirror (e.g. anonymous.4open.science) or allowlist third-party baseline repos."
+    },
+    {
+      "severity": "INFO",
+      "code": "ANONYMOUS_LINK_DETECTED",
+      "path": null,
+      "line": null,
+      "excerpt": "",
+      "message": "detected 1 anonymized artifact link(s)",
+      "hint": "Verify the anonymized link strips commit author metadata and repo names."
+    }
+  ]
+}

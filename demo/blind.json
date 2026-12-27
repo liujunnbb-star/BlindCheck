@@ -1,0 +1,7 @@
+{
+  "authors": ["Lin Qian", "Bo Han"],
+  "affiliations": ["Northbridge Institute"],
+  "grants": ["FAKE-NSFC-2026-0001"],
+  "handles": ["linqian-lab"],
+  "allow_urls": ["https://github.com/baseline-org/public-bench"]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "BlindCheck"
+  short_description: "Audit double-blind submissions for author, affiliation, link, and path leaks"
+  default_prompt: "Use $blind-check to scan this manuscript and supplementary folder for double-blind anonymity leaks before submission."
